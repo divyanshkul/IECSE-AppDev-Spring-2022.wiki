@@ -11,7 +11,7 @@ IECSE App Dev Team
 
 
 
-## FAQ
+## FAQs
 
 ### 1. How does this Bootcamp work?
 The Bootcamp is divided into 4 weeks of content. Each week you will be learning new things, but which will use the previous week's content too. So make sure you don't skip weeks in between. Try to finish the given work in that specified week itself. But in case you do fall behind, try to cover up as soon as possible. Don't be shy and ask your mentors and friends for help if needed. As silly as the doubt may seem, we can guarantee that at least a few more people have it, so don't be afraid to ask!
