@@ -73,6 +73,6 @@ If running ```git --version``` returns an output like this, congratulations you 
 
 ![image](https://user-images.githubusercontent.com/34028379/156879788-ac313003-3b90-45f0-9d07-27283595dc8a.png)
 
-Here is a git commands [cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf) for your references
+Here is a git commands [cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf) for your reference
 
 #### If all of this seems a little overwhelming, don't worry, we will guide you through using everything 
