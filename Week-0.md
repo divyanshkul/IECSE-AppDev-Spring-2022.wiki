@@ -7,9 +7,7 @@ Welcome to Week 0, this week we'll get you up and running with the flutter devel
 
 
 * Installing Flutter on your local system
-     * Running a sample app on your system or an actual phone
-
-
+     * Creating your first flutter app
 * Flutter introduction
      * Project structure
      * Brief about Pubspec
