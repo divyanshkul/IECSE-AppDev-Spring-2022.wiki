@@ -3,11 +3,16 @@ So, hopefully you have successfully created your first flutter app, in this modu
 
 ### Project Structure
 If you open your project folder in VSCode (or Android Studio) it will look something like this
-![image](https://user-images.githubusercontent.com/34028379/156919198-23eaeafa-cc37-4a1d-98ea-1d1c565511cc.png)
+![image](
+<p align="center">
+<img  src="https://user-images.githubusercontent.com/34028379/156919198-23eaeafa-cc37-4a1d-98ea-1d1c565511cc.png" alt="drawing" width="800"/>
 
 
 #### Let's have a deeper look into the folder structure of our project and see the use of each file
-![image](https://user-images.githubusercontent.com/34028379/156919163-d2b34abf-46cf-4f23-a529-526d34dbbc5f.png)
+<p align="center">
+<img  src="https://user-images.githubusercontent.com/34028379/156919163-d2b34abf-46cf-4f23-a529-526d34dbbc5f.png"/>
+</p>
+
 
 * **lib** : This folder will contain all your code files with the `.dart` extension which is used to render your Flutter app.
 
@@ -22,6 +27,7 @@ If you open your project folder in VSCode (or Android Studio) it will look somet
 
 ### Running your app:
 Let's (finally!) get to running you app on an Android or iOS device.
+
 There are two ways you can run the app
 1. Emulator
 2. On your own physical device using ADB
@@ -37,5 +43,15 @@ There are two ways you can run the app
 ![image](https://user-images.githubusercontent.com/34028379/156937748-617aadef-4c30-4cf1-8311-4d82679762ac.png)
 
 
-Choose the device that you created in the previous step. 
+4. Choose the device that you created in the step 1
 ![image](https://user-images.githubusercontent.com/34028379/156937777-3d17b20e-5cd3-4e26-9ecc-297237c0c3ac.png)
+
+
+5. Voila! If you completed all the steps perfectly, then your emulator should show you an app like this!
+
+
+
+
+<img  src="https://user-images.githubusercontent.com/34028379/156938035-81c7ac14-5341-491f-a536-61b2c33dd57c.png" height="400"/>
+
+
