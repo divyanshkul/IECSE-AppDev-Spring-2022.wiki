@@ -33,7 +33,7 @@ To create your first flutter app, open terminal in your desired folder and run
 
 ```flutter create my_first_app```
 
-![image](https://user-images.githubusercontent.com/34028379/156918455-c9577999-fc21-40ed-8242-b141fc6f2e22.png)
+![image](https://user-images.githubusercontent.com/34028379/156919023-93042f9c-4c34-4629-9d71-20198144938c.png)
 
 The output should look like this, now open this folder in VS Code and voila! You have just created your very first flutter app. Now, in the net module we will get into running this app on an emulator or your real android device.
 
