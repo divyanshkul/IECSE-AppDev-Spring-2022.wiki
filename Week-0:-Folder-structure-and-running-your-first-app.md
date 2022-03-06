@@ -40,10 +40,14 @@ There are two ways you can run the app
 2. Open your project in VS Code
 
 3. Go to Run --> Run without Debugging
+
+
 ![image](https://user-images.githubusercontent.com/34028379/156937748-617aadef-4c30-4cf1-8311-4d82679762ac.png)
 
 
 4. Choose the device that you created in the step 1
+
+
 ![image](https://user-images.githubusercontent.com/34028379/156937777-3d17b20e-5cd3-4e26-9ecc-297237c0c3ac.png)
 
 
@@ -54,4 +58,12 @@ There are two ways you can run the app
 
 <img  src="https://user-images.githubusercontent.com/34028379/156938035-81c7ac14-5341-491f-a536-61b2c33dd57c.png" height="400"/>
 
+### Running on a physical device
+1. Enable Android debugging on your android phone
+    * [Tutorial](https://www.youtube.com/watch?v=v01ISnOIbL8)
+
+2. Your phone should then show up in Step 4 of the previous section, all the rest of the steps remain the same.
+
+
+Congrats! You have successfully compiled your first react app! There's lots more to come during this bootcamp, sit tight!
 
