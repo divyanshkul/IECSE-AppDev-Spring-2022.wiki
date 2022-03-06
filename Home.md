@@ -14,6 +14,13 @@ IECSE App Dev Team
 [Home](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki)
 
 #### Week 0
+* [Introduction to Git and GitHub](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Week-0:-Introduction-to-Git-and-GitHub)
+* [Flutter - Installation and Creating Demo App](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Week-0:-Installing-Flutter-on-your-local-system)
+* [Running your App on a Device](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Week-0:-Folder-structure-and-running-your-first-app)
+* [Task 0: Your First App](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Task-0:-Your-first-flutter-app)
+
+#### Week 1
+* To Be Added
 
 
 ### Instructions - 
@@ -46,7 +53,10 @@ IECSE App Dev Team
 
 6. All the tasks and resources for the winter project will be posted in the [wiki](https://github.com/skully-coder/IECSE-App-Winter-Project-20/wiki).
 
-7. We are always here to help, if you are stuck at anytimg, please free to contact us!
+7. As important as it is, I'd like to reiterate **DO NOT COMMIT ON THE MAIN BRANCH**
+
+8. We are always here to help, if you are stuck at anytimg, please free to contact us!
+
 
 
 Confused? Read the [FAQs](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022#faqs)
