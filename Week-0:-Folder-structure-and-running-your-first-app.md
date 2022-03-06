@@ -20,3 +20,22 @@ If you open your project folder in VSCode (or Android Studio) it will look somet
 
 * **ios/ & android/ & windows//** - Since flutter is a cross platform tool, you can build apps for iOS, Android and even Windows using the same code. These folders allow us to customise minute things with respect to each platform, including app icons and settings where you set what permissions you’ll need for your application (like access to location, Bluetooth). So to switch app icons or to allow some special features like ARCore to run on your device, you need to changes specifics here.
 
+### Running your app:
+Let's (finally!) get to running you app on an Android or iOS device.
+There are two ways you can run the app
+1. Emulator
+2. On your own physical device using ADB
+
+### Running on an Android/iOS Emulator
+1. You need to open Android Studio (or Xcode), go to manage devices, and create a virtual device, see detailed steps in this video
+    * [Android Studio](https://www.youtube.com/watch?v=DAtWd-wi0oM)
+    * [Xcode](https://www.youtube.com/watch?v=Fo1A36RsoCI) (she takes the example of a swift app, you can ignore those bits, focus on creating the virtual device)
+
+2. Open your project in VS Code
+
+3. Go to Run --> Run without Debugging
+![image](https://user-images.githubusercontent.com/34028379/156937748-617aadef-4c30-4cf1-8311-4d82679762ac.png)
+
+
+Choose the device that you created in the previous step. 
+![image](https://user-images.githubusercontent.com/34028379/156937777-3d17b20e-5cd3-4e26-9ecc-297237c0c3ac.png)
