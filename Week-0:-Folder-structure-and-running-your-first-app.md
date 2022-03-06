@@ -9,3 +9,14 @@ If you open your project folder in VSCode (or Android Studio) it will look somet
 #### Let's have a deeper look into the folder structure of our project and see the use of each file
 ![image](https://user-images.githubusercontent.com/34028379/156919163-d2b34abf-46cf-4f23-a529-526d34dbbc5f.png)
 
+* **lib** : This folder will contain all your code files with the `.dart` extension which is used to render your Flutter app.
+
+
+* **lib\main.dart** : This file will contain the code which launches the app, every time you run the app. You will create Flutter Widgets in this file.
+
+
+* **pubspec.yaml** - stores a list of packages that are required to run the application, just like package.json does it. You should remember that in Flutter projects you cannot use `pub` directly, but instead, you will use the Flutter command: `flutter pub get <package_name>`. If using VSCode, `pubspec.yaml` page has a download button on the side which runs the above command for all packages you need
+
+
+* **ios/ & android/ & windows//** - Since flutter is a cross platform tool, you can build apps for iOS, Android and even Windows using the same code. These folders allow us to customise minute things with respect to each platform, including app icons and settings where you set what permissions you’ll need for your application (like access to location, Bluetooth). So to switch app icons or to allow some special features like ARCore to run on your device, you need to changes specifics here.
+
