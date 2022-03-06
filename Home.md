@@ -13,21 +13,41 @@ IECSE App Dev Team
 
 [Home](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki)
 
-### Week 0
+#### Week 0
 
 
-## FAQs
+### Instructions - 
+1. We will be using GitHub to accept and upload all your solutions to the tasks in the winter project
 
-### 1. How does this Bootcamp work?
-The Bootcamp is divided into 4 weeks of content. Each week you will be learning new things, but which will use the previous week's content too. So make sure you don't skip weeks in between. Try to finish the given work in that specified week itself. But in case you do fall behind, try to cover up as soon as possible. Don't be shy and ask your mentors and friends for help if needed. As silly as the doubt may seem, we can guarantee that at least a few more people have it, so don't be afraid to ask!
+2.  You will be creating your own branch to upload your solutions for the project
+    * Create your own branch using the the command - `git checkout -b <branch-name>` and the `branch-name` should be in the format : `<first-name>-<last-name>`. For example: `git checkout -b Divyansh-Kulshreshtha`, here the `-b` tag is used to create a new branch.
+  
+3.  All commits should be made to your _own branch_. **Do not commit to main/master branch**. To prevent this always check what branch you're on before committing any changes, the command to check current branch ```git branch``` and to checkout(change to) a branch, `git checkout <branch-name>`. 
 
-Every week the table of contents will be updated with links to the new content. Make sure you follow the order in which it's given. We also have a few tasks/ mini-projects planned for you, the code of which you will have to push to this repo once done.
+4. Follow these steps to submit your solutions - 
+    * Add all unstaged files using the command `git add .`. The `.` here means that all the files in the current directory will be staged/added to be committed.
+    * To commit to your branch, use the following command: `git commit -m "Commit Message"`.   
+      The format of the commit message should be as follows : `"Task #<task_no> : <task_description>`. Mention any errors or issues if any so that we can help you rectify them.
+    * To finally push your code, use the following command: `git push origin <branch-name>`. If you are pushing your code for the first time, you will be prompted to provide your login details before you are able to push your code. If you are unable to push your code, contact any of the mentors or the ManComm members.
+   * To pull the solutions to the task, use the following commands :   
+        ```Bash
+        git checkout main
+        git pull origin main
+        ```
 
-So every week you'll be introduced to new topics and will be given enough resources(video and textual) to learn. After you're clear with the concepts you will have to complete an assignment using the starter code provided and submit it through Github.
+   * An example of how this will look :   
+        ```Bash
+        git checkout -b Divyansh-Kulshreshtha
+        git add .                           //stage all the files in the directory for commit
+        git commit -m "Task #00: Description"
+        git push origin Divyansh-Kulshreshtha     //this pushes the code to your own branch
+        ```
+5. All the solutions will be posted in the main branch after the week ends
 
-### 2. I've finished the week before time, Now what?
-There's always so much more to do with the topics given in this project. Try to go deeper with the concepts or try practicing the stuff you've learnt by making small projects. Ask your mentors to give you extra work if you can't think of anything. We'll make sure you're occupied.
+6. All the tasks and resources for the winter project will be posted in the [wiki](https://github.com/skully-coder/IECSE-App-Winter-Project-20/wiki).
 
-### 3. Are there any pre-requisites?
-Nope. We are not expecting any kind of App Dev experience from you, everything will be taught from the ground up.
+7. We are always here to help, if you are stuck at anytimg, please free to contact us!
+
+
+Confused? Read the [FAQs](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022#faqs)
 
