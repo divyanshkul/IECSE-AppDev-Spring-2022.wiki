@@ -29,4 +29,12 @@ If your output almost matches the above output, congratulations! You have succes
 
 
 ## Creating your first flutter app :rocket: 
+To create your first flutter app, open terminal in your desired folder and run 
+
+```flutter create my_first_app```
+
+![image](https://user-images.githubusercontent.com/34028379/156918455-c9577999-fc21-40ed-8242-b141fc6f2e22.png)
+
+The output should look like this, now open this folder in VS Code and voila! You have just created your very first flutter app. Now, in the net module we will get into running this app on an emulator or your real android device.
+
 
