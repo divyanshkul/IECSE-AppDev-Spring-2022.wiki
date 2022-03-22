@@ -16,7 +16,8 @@ Material App is the main or core component of flutter. It contains widgets that 
 
 ### Code Snippet
 
-```void main() {
+```dart 
+void main() {
 
   runApp(MaterialApp(
     title: 'IECSE AppDev Spring BootCamp 2022',
@@ -41,7 +42,7 @@ The scaffold is class used in flutter for application design. It implements the 
 
 ### Code Snippet
 
-```
+```dart
 Widget build(BuildContext context)
 {
   return Scaffold(
@@ -69,7 +70,7 @@ AppBar is usually the topmost component of the app (or sometimes the bottom-most
 
 ### Code Snippet
 
-```
+```dart
 void main() {
   runApp(MaterialApp(
     home: Scaffold(
@@ -105,7 +106,7 @@ A container widget is same as ```<div>``` tag in html. If this widget does not c
 
 ### Code Snippet
 
-```
+```dart
 class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
