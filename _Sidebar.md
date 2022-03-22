@@ -9,4 +9,4 @@
 * [Task 0: Your First App](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Task-0:-Your-first-flutter-app)
 
 ## [Week 1](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Week-1)
-* To Be Added
+* [Basics of Dart and OOP](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Basics-of-Dart-and-OOP)
