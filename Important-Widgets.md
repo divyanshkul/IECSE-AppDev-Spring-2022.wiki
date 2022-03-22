@@ -91,7 +91,7 @@ void main() {
 
 The container in Flutter is a parent widget that can contain multiple child widgets and manage them efficiently through width, height, padding, background colour, etc. It is a widget that combines common painting, positioning, and sizing of the child widgets. It is also a class to store one or more widgets and position them on the screen according to our needs. Generally, it is similar to a box for storing contents. It allows many attributes to the user for decorating its child widgets, such as using margin, which separates the container with other contents.
 
-A container widget is same as <div> tag in html. If this widget does not contain any child widget, it will fill the whole area on the screen automatically. Otherwise, it will wrap the child widget according to the specified height & width.
+A container widget is same as ```<div>``` tag in html. If this widget does not contain any child widget, it will fill the whole area on the screen automatically. Otherwise, it will wrap the child widget according to the specified height & width.
 
 ## Properties of Container Class:
 
