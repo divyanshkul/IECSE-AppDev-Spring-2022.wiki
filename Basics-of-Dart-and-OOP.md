@@ -1,3 +1,99 @@
+# Dart
+Dart is an open-source general-purpose programming language. It is originally developed by Google. Dart is an object-oriented language with C-style syntax. It supports programming concepts like interfaces, classes, unlike other programming languages Dart doesn’t support arrays. Dart collections can be used to replicate data structures such as arrays, generics, and optional typing.
+
+The following code shows a simple Dart program −
+```dart
+void main() {
+   print("Dart language is easy to learn");
+}
+```
+### main( ) in Dart
+The main() function is a predefined method in Dart. It is the most important and mandatory part of any Dart Program. Any Dart script requires the main() method for its execution. This method acts as the entry point for any Dart application. It is responsible for executing all library functions, user-defined statements, and user-defined functions.
+
+```dart
+void main()
+{
+    //main() function body 
+}
+```
+### Variables and Data types
+Variable is named storage location and Data types simply refers to the type and size of data associated with variables and functions.
+
+Dart uses var keyword to declare the variable. The syntax of var is defined below,
+
+```dart
+var name = 'Dart';
+```
+The final and const keyword are used to declare constants. They are defined as below −
+
+```dart
+void main() {
+   final a = 12;
+   const pi = 3.14;
+   print(a);
+   print(pi);
+}
+```
+Dart language supports the following data types −
+* Numbers - It is used to represent numeric literals – Integer `int` and Double `double`.
+* Strings - It represents a sequence of characters. String `String` values are specified in either single or double quotes
+* Booleans - Dart uses the `bool` keyword to represent Boolean values – `true` and `false`.
+* Lists and Maps - It is used to represent a collection of objects. A simple `List` can be defined as below −
+ ```dart
+void main() {
+   var list = [1,2,3,4,5];
+   print(list);
+}
+```
+`Map` can be defined as shown here −
+```dart
+void main() {
+   var mapping = {'id': 1,'name':'Dart'};
+   print(mapping);
+}
+```
+* Dynamic − If the variable type is not defined, then its default type is dynamic. The following example illustrates the dynamic type variable −
+```dart
+void main() {
+   dynamic name = "Dart";
+   print(name);
+}
+```
+
+### Decision making and loops
+A decision making block evaluates a condition before the instructions are executed. Dart supports If, If..else and switch statements.
+
+Loops are used to repeat a block of code until a specific condition is met. Dart supports for, for..in , while and do..while loops.
+
+Let us understand a simple example about the usage of control statements and loops −
+```dart
+void main() {
+   for( var i = 1 ; i <= 10; i++ ) {
+      if(i%2==0) {
+         print(i);
+      }
+   }
+}
+```
+The above code prints the even numbers from 1 to 10.
+
+### Functions
+A function is a group of statements that together performs a specific task. Let us look into a simple function in Dart as shown here −
+```dart
+void main() {
+   add(3,4);
+}
+void add(int a,int b) {
+   int c;
+   c = a+b;
+   print(c);
+}
+```
+The above function adds two values and produces 7 as the output.
+
+
+
+
 # Concepts of OOP
 Object-oriented programming combines a group of data attributes with functions or methods into a unit called an "object." Typically, OOP languages are class-based, which means that a class defines the data attributes and functions as a blueprint for creating objects, which are instances of the class.
 
