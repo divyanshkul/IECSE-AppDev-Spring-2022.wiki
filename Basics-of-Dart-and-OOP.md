@@ -91,9 +91,64 @@ void main() {
   print( "Full name: ${ p1.getFullName() }" );
   print( "Age: ${ p1.age }" );
 }
+```
+In the above example, our constructor function Person needs two required positional arguments while age has a default 18 value. Dart provides a shorthand syntax for a constructor function to set instance variables.
+
+```dart
+Person( this.firstName, this.lastName, [ this.age = 18 ] );
+```
+This is the preferred way to write a constructor whose only job is to set initial values to the instance variables. Optional parameters must have a default value, else `null` will be set by the constructor even if the default value was given in instance variable declaration in the class.
+
+### Named constructors
+Dart provides multiple constructors on a class. Apart from default constructors, other constructors must have a name. While creating an object from a class, we need to use the name named constructor.
+```dart
+/**
+ * Dart supports having multiple constructor functions in a class.
+ * But only one default constructor function is allowed which will be called implicitly.
+ * Other constructor function must be registered with `MyClass.constructorName() {}` syntax.
+ *
+ * While creating an object, we can specify a constructor function using below syntax.
+ * -> var obj = new MyClass.constructorName();
+ *
+ * When it comes to a constructor function whose only job is to initialize instance variables,
+ * Dart provides an easier syntax to write default or named constructor function.
+ * -> MyClass( this.instVarOne, this.instVarTwo, [ this.instVarThree = 'DefaultVal' ] );
+ */
+void main() {
+
+  // create `ross` object
+  Person p1 = Person.initWithUpperCase( 'Praveen', 'Varma' );
+  print( "Full name: ${ p1.getFullName() }" );
+}
+
+// simple Person class with multiple constructor functions
+class Person {
+  
+  // instance variables with `null` value
+  String firstName, lastName;
+  
+  // instance variable with `null` value
+  int age;
+
+  // default constructor function
+  Person( this.firstName, this.lastName, [ this.age = 18 ] );
+
+  // named constructor: initWithUpperCase
+  Person.initWithUpperCase( String firstName, String lastName, [ int age = 18 ] ) {
+    this.firstName = firstName.toUpperCase();
+    this.lastName = lastName.toUpperCase();
+    this.age = age;
+  }
+
+  // instance methods
+  String getFullName() {
+    return this.firstName + " " + this.lastName;
+  }
+}
 
 
 ```
+Apart from the name, there is no difference between default and named constructors. We can also use the shorthand instance variable assignment syntax for the named constructors as well.
 
 
 ## Object
