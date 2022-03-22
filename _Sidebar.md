@@ -8,5 +8,5 @@
 * [Running your App on a Device](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Week-0:-Folder-structure-and-running-your-first-app)
 * [Task 0: Your First App](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Task-0:-Your-first-flutter-app)
 
-## Week 1
+## [Week 1](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Week-1)
 * To Be Added
