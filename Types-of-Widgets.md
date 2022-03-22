@@ -53,13 +53,13 @@ class _MyAppState extends State<MyApp> {
 The name of the Stateful Widget is MyApp which is called from the runApp() and extends a stateful widget. In the MyApp class, we override the create state function. This createState() function is used to create a mutable state for this widget at a given location in the tree. This method returns an instance for the respected state subclass. The other class which is _MyAppState extends the state, which manages all the changes in the widget. Inside this class, the build function is overridden which takes the BuildContext as the parameter. This build function returns a widget where we design the UI of the app. Since it is a stateful widget the build function is called many times which creates the entire UI once again with all the changes.
 
 ### What is difference between stateless and stateful widgets:
-Stateless Widget:
+**Stateless Widget**:
 * Stateless Widgets are static widgets.
 * They do not depend on any data change or any behavior change.
 * Stateless Widgets do not have a state, they will be rendered once and will not update themselves, but will only be updated when external data changes.
 * For Example: Text, Icon, RaisedButton are Stateless Widgets. 
 
-Stateful Widget:
+**Stateful Widget**:
 * Stateful Widgets are dynamic widgets.
 * They can be updated during runtime based on user action or data change.
 * Stateful Widgets have an internal state and can re-render if the input data changes or if Widget’s state changes.
