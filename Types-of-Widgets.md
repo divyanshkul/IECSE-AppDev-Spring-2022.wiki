@@ -1,6 +1,7 @@
 ### Types of Widgets
 There are broadly two types of widgets in Flutter,
-State-full Widgets and Stateless Widgets. The names are self-explanatory.
+Stateful Widgets and Stateless Widgets. The names are self-explanatory!
+
 ## What is Stateless Widget?
 A widget that does not require mutable state. A stateless widget is a widget that describes part of the user interface by building a constellation of other widgets that describe the user interface more concretely.
 ### How to Write a Stateless Widget?
