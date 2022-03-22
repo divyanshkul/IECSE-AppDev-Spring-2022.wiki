@@ -75,7 +75,7 @@ class Person {
 }
 
 ```
-Usage in main()
+Usage in main( )
 ```dart
 /**
  * A constructor function of the class is implicitly called by the Dart when an object is created from it.
@@ -87,9 +87,9 @@ Usage in main()
 void main() {
 
   // create `ross` object
-  Person ross = new Person( 'Ross', 'Geller' );
-  print( "Full name: ${ ross.getFullName() }" );
-  print( "Age: ${ ross.age }" );
+  Person p1 = new Person( 'Praveen', 'Varma' );
+  print( "Full name: ${ p1.getFullName() }" );
+  print( "Age: ${ p1.age }" );
 }
 
 
