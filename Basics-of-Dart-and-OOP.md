@@ -86,7 +86,7 @@ Usage in main( )
  */
 void main() {
 
-  // create `ross` object
+  // create `p1` object
   Person p1 = new Person( 'Praveen', 'Varma' );
   print( "Full name: ${ p1.getFullName() }" );
   print( "Age: ${ p1.age }" );
@@ -116,7 +116,7 @@ Dart provides multiple constructors on a class. Apart from default constructors,
  */
 void main() {
 
-  // create `ross` object
+  // create `p1` object
   Person p1 = Person.initWithUpperCase( 'Praveen', 'Varma' );
   print( "Full name: ${ p1.getFullName() }" );
 }
@@ -146,11 +146,70 @@ class Person {
   }
 }
 
-
 ```
 Apart from the name, there is no difference between default and named constructors. We can also use the shorthand instance variable assignment syntax for the named constructors as well.
 
 
+### Getters and setters
+A combination of the getter and the setter methods are used to transform and/or encapsulate instance variables. In Dart, the getter is an instance method specified by `get` keyword. This method does not take any arguments, hence it does not contain parentheses `()`. While the setter method is specified by `set` keyword which receives value to be set as an argument.
+
+```dart
+/**
+ * A getter function is called when it is accessed like an instance variable on the object.
+ * A setter function is called when a value is assigned to object with the same variable name.
+ *
+ * We use `get` keyword to define a `getter` function.
+ * Getter function does not take any arguments and returns a value.
+ * Hence getter function does not have parentheses. They can also be fat-arrow functions for simplicity.
+ * -> String get funcName { return_statement; }
+ * -> String get funcName => return_statement;
+ *
+ * We use `set` keyword to define a `setter` function.
+ * A setter function takes one arguments which is the value user is trying to set and returns no value (void).
+ * -> void set funcName () { statements; }
+ * -> void set funcName => statement;
+ */
+void main() {
+
+  var p1 = Person( "Praveen Varma" );
+  print( p1.fullName );
+
+  // change name
+  p1.fullName = "Alan Walker";
+  print( p1.fullName );
+}
+
+class Person {
+  
+   // _ (underscore) prefix makes variables private to the library
+  String _firstName, _lastName;
+  
+  // default constructor
+  Person( String name ) {
+    var nameParts = name.split(" "); // split name by a space
+    this._firstName = nameParts[ 0 ];
+    this._lastName = nameParts[ 1 ];
+  }
+
+  // getter function for `fullName` property
+  String get fullName {
+    return "${ this._firstName } ${ this._lastName }";
+  }
+
+  // setter function for `fullName` property
+  void set fullName( String name ) {
+    var nameParts = name.split(" "); // split name by a space
+    this._firstName = nameParts[ 0 ];
+    this._lastName = nameParts[ 1 ];
+  }
+}
+
+```
+In the above example, a getter can also be written using Fat Arrow function syntax like below but without any arguments.
+
+```dart
+String get fullName => "${ this._firstName } ${ this._lastName }";
+```
 ## Object
 An object is a real-life entity such as a table, human, car, etc. The object has two characteristics - state and behavior. Let's take an example of a car which has a name, model name, price and behavior moving, stopping, etc. The object-oriented programming offers to identify the state and behavior of the object.
 
