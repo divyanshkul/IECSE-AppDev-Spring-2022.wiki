@@ -8,7 +8,7 @@ void main() {
 }
 ```
 ### main( ) in Dart
-The main() function is a predefined method in Dart. It is the most important and mandatory part of any Dart Program. Any Dart script requires the main() method for its execution. This method acts as the entry point for any Dart application. It is responsible for executing all library functions, user-defined statements, and user-defined functions.
+The `main()` function is a predefined method in Dart. It is the most important and mandatory part of any Dart Program. Any Dart script requires the main() method for its execution. This method acts as the entry point for any Dart application. It is responsible for executing all library functions, user-defined statements, and user-defined functions.
 
 ```dart
 void main()
@@ -52,7 +52,7 @@ void main() {
    print(mapping);
 }
 ```
-* Dynamic − If the variable type is not defined, then its default type is dynamic. The following example illustrates the dynamic type variable −
+* Dynamic − If the variable type is not defined, then its default type is `dynamic`. The following example illustrates the dynamic type variable −
 ```dart
 void main() {
    dynamic name = "Dart";
@@ -61,9 +61,9 @@ void main() {
 ```
 
 ### Decision making and loops
-A decision making block evaluates a condition before the instructions are executed. Dart supports If, If..else and switch statements.
+A decision making block evaluates a condition before the instructions are executed. Dart supports `if`, `if..else` and `switch` statements.
 
-Loops are used to repeat a block of code until a specific condition is met. Dart supports for, for..in , while and do..while loops.
+Loops are used to repeat a block of code until a specific condition is met. Dart supports `for`, `for..in` , `while` and `do..while` loops.
 
 Let us understand a simple example about the usage of control statements and loops −
 ```dart
@@ -78,7 +78,10 @@ void main() {
 The above code prints the even numbers from 1 to 10.
 
 ### Functions
-A function is a group of statements that together performs a specific task. Let us look into a simple function in Dart as shown here −
+Functions are the building blocks of readable, maintainable, and reusable code. A function is a set of statements to perform a specific task. Functions organize the program into logical blocks of code. Once defined, functions may be called to access code. This makes the code reusable. Moreover, functions make it easy to read and maintain the program’s code.
+
+A function declaration tells the compiler about a function's name, return type, and parameters. A function definition provides the actual body of the function.
+Let us look into a simple function in Dart as shown here −
 ```dart
 void main() {
    add(3,4);
@@ -90,6 +93,25 @@ void add(int a,int b) {
 }
 ```
 The above function adds two values and produces 7 as the output.
+
+#### Lambda functions
+Lambda functions are a concise mechanism to represent functions. These functions are also called as Arrow functions.
+Syntax-
+```dart
+[return_type]function_name(parameters)=>expression;
+```
+Example:
+```dart
+void main() { 
+   printMsg(); 
+   print(test()); 
+}  
+printMsg()=>
+print("hello"); 
+
+int test()=>123;                       
+// returning function
+```
 
 
 
