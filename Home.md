@@ -20,10 +20,10 @@ IECSE App Dev Team
 * [Task 0: Your First App](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Task-0:-Your-first-flutter-app)
 
 #### Week 1 :rocket:
-* [Basics of Dart and OOP]
-* [What is a WIDGET?]
-* [Types of widgets]
-* [Important Widgets]
+* [Basics of Dart and OOP](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/)
+* [What is a WIDGET?](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/)
+* [Types of widgets](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/)
+* [Important Widgets](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/)
 
 
 ### Instructions - 
