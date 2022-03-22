@@ -31,5 +31,43 @@ void main(){
 }
 ```
 
-
 This programming style is pervasive in popular programming languages such as Java, C++, Python, JavaScript and C# among others. By defining sets of classes that represent and encapsulate objects in a program, the classes can be organized into modules, improving the structure and organization of software programs.
+
+# Dart and OOP
+
+Dart is an object-oriented programming language, and it supports all the concepts of object-oriented programming such as classes, object, inheritance, mixin, and abstract classes. As the name suggests, it focuses on the object and objects are the real-life entities. The Object-oriented programming approach is used to implement the concept like polymorphism, data-hiding, etc.
+
+## Class
+We use `class` keyword to create a class in Dart. Instance Variables and Instance Methods live on the object. `this` keyword inside an instance method points to the object itself, hence we can access a property of the object.
+A Class is a user-defined data type that describes the characteristics and behavior of it. To get all properties of the class, we must create an object of that class. The syntax of the class is given below.
+
+```dart
+class ClassName {  
+    <fields>  
+    <getter/setter>     
+    <constructor>  
+    <functions>  
+}
+```
+## Object
+An object is a real-life entity such as a table, human, car, etc. The object has two characteristics - state and behavior. Let's take an example of a car which has a name, model name, price and behavior moving, stopping, etc. The object-oriented programming offers to identify the state and behavior of the object.
+
+We can access the class properties by creating an object of that class. In Dart, The object can be created by using a new keyword followed by class name. The syntax is given below.
+
+```dart
+var objectName = new ClassName(<constructor_arguments>)  
+```
+## Inheritance
+Dart supports inheritance, which is used to create new classes from an existing class. The class that to be extended is called parent /superclass, and the newly created class is called child/subclass. Dart provides extends keyword to inherit the properties of parent class in child class. The syntax is given below.
+
+```dart
+class child_class_name extends parent_class_name
+```
+
+
+
+
+
+
+
+
