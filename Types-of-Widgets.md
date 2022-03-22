@@ -64,6 +64,9 @@ Here we have declared our main class called `MyApp` which extends the `StatefulW
 
 The name of the `Stateful` Widget is `MyApp` which is called from the `runApp()` and extends a stateful widget. In the MyApp class, we override the create state function. This `createState()` function is used to create a mutable state for this widget at a given location in the tree. This method returns an instance for the respected state subclass. The other class which is `_MyAppState` extends the state, which manages all the changes in the widget. Inside this class, the `build` function is overridden which takes the `BuildContext` as the parameter. This build function returns a widget where we design the UI of the app. Since it is a stateful widget the `build` function is called many times which creates the entire UI once again with all the changes.
 
+> [Click](https://appdividend.com/2018/12/16/how-to-create-stateful-widget-in-flutter) here to read more about creating Stateless Widgets.
+
+
 ### What is the difference between Stateless and Stateful widgets:
 **Stateless Widget**:
 * Stateless Widgets are static widgets.
