@@ -134,7 +134,49 @@ class MyApp extends StatelessWidget {
   }
 }
 ```
-[Flutter - Container cheat sheet](https://medium.com/jlouage/container-de5b0d3ad184)
+# Column
+`Column` Widget allows a user to arrange its contents vertically.
+
+To cause a child to expand to fill the available vertical space, wrap the child in an `Expanded` widget.
+```dart
+Widget tile(...) {
+    ...
+    return Column(
+        mainAxisAlignment: ...
+        mainAxisSize: ...
+        crossAxisAlignment: ...
+        children: [
+            ...
+        ],
+    );
+}
+```
+
+# Row
+As we see `Column` distributes content vertically, `Row` is used for horizontal distribution of contents. `Row` widget displays its children in a horizontal array.
+
+To cause a child to expand to fill the available horizontal space, wrap the child in an `Expanded` widget.
+```dart
+Widget tile(...) {
+    ...
+    return Row(
+        mainAxisAlignment: ...
+        mainAxisSize: ...
+        crossAxisAlignment: ...
+        children: [
+            ...
+        ],
+    );
+}
+```
+
+### Useful links
+
+[Flutter Widgets Catelog](https://flutter.dev/docs/development/ui/widgets)
+[Container cheat sheet](https://medium.com/jlouage/container-de5b0d3ad184)
+[Row/Column cheat sheet](https://medium.com/jlouage/flutter-row-column-cheat-sheet-78c38d242041)
+
+
 
 
 
