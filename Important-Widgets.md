@@ -3,15 +3,15 @@ Material App is the main or core component of flutter. It contains widgets that 
 
 ## Some Properties of MaterialApp
 
-color: It controls the primary color used in the application.
-darkTheme: It provided theme data for the dark theme for the application.
-debugShowCheckedModeBanner: This property takes in a boolean as the object to decide whether to show the debug banner or not.
-home: This property takes in widget as the object to show on the default route of the app.
-theme: This property takes in ThemeData class as the object to describe the theme for the MaterialApp.
-themeMode:  This property holds ThemeMode enum as the object to decide the theme for the material app.
-title: The title property takes in a string as the object to decide the one-line description of the app for the device.
-routes: The routes property takes in LogicalKeySet class as the object to control the app’s topmost level routing.
-navigatorObserver: This property holds List<NavigatorObserver> as the object to create a list of observers for the navigator.
+* color: It controls the primary color used in the application.
+* darkTheme: It provided theme data for the dark theme for the application.
+* debugShowCheckedModeBanner: This property takes in a boolean as the object to decide whether to show the debug banner or not.
+* home: This property takes in widget as the object to show on the default route of the app.
+* theme: This property takes in ThemeData class as the object to describe the theme for the MaterialApp.
+* themeMode:  This property holds ThemeMode enum as the object to decide the theme for the material app.
+* title: The title property takes in a string as the object to decide the one-line description of the app for the device.
+* routes: The routes property takes in LogicalKeySet class as the object to control the app’s topmost level routing.
+* navigatorObserver: This property holds List<NavigatorObserver> as the object to create a list of observers for the navigator.
 
 
 ### Code Snippet
