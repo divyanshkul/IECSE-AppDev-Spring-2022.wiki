@@ -1,7 +1,8 @@
 ### Types of Widgets
-There are broadly two types of widgets in Flutter-
-* Stateful Widgets 
-* Stateless Widgets
+There are broadly two types of widgets based on the state of the Widget itself-
+* `Stateless` Widgets 
+* `Stateful` Widgets
+
 The names are self-explanatory!
 
 ## What is Stateless Widget?
