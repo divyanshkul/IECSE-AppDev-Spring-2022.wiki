@@ -4,6 +4,7 @@ Material App the main or core component of flutter. It contains widgets that are
 The following code shows a simple code snippet which calls MaterialApp():
 
 void main() {
+
   runApp(MaterialApp(
     title: 'IECSE AppDev Spring BootCamp 2022',
     theme: ThemeData(
