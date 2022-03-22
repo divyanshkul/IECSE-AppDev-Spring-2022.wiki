@@ -4,6 +4,7 @@ Object-oriented programming combines a group of data attributes with functions o
 A simple example would be a class representing a person. The person class would contain attributes to represent information such as the person’s age, name, height, etc. The class definition might also contain functions such as "sayMyName" which would simply print that person’s name to the screen.
 ```dart
 class Person{
+
 // attributes
 int age;
 String name;
@@ -12,21 +13,21 @@ double height;
 // constructor
 Person(String name){
 this.name = name;
-}
+ }
+
 // method or fucntion
 void sayMyName(){
 print("My name is $name");
-}
+ }
 }
 ```
 A family could be constructed by instantiating person objects from the class for each member of the family. Each person object would contain different data attributes since each person is unique.
 
 ```dart
 void main(){
-Person p1 = Person("Praveen");
-p1.sayMyName();
-// prints `My name is Praveen`
-
+ Person p1 = Person("Praveen");
+ p1.sayMyName();
+ // prints `My name is Praveen`
 }
 ```
 
