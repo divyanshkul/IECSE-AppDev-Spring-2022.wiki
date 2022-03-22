@@ -26,6 +26,8 @@ The scaffold is class used in flutter for application design. It implements the 
 1) AppBar: It displays a horizontal bar which mainly placed at the top of the Scaffold. appBar uses the widget AppBar which has its own properties like elevation, title, brightness, etc. 
 2) Body: It will display the main or primary content in the Scaffold. It is below the appBar and under the floatingActionButton. The widgets inside the body are at the left-corner by default. 
 
+The following code shows a simple code snippet which calls Scaffold():
+
 ```
 Widget build(BuildContext context)
 {
