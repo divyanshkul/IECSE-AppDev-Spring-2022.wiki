@@ -46,3 +46,7 @@ There are mainly 14 categories in which the flutter widgets are divided. They ar
 * **Text**: This display text.
 
 
+Further reading, [Types of widgets](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/)
+
+
+
