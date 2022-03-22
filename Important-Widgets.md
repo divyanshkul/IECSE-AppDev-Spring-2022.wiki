@@ -20,7 +20,7 @@ The following code shows a simple code snippet which calls MaterialApp():
   ));
 }
 
-# Scaffold
+#Scaffold
 The scaffold is class used in flutter for application design. It implements the basic material design visual layout structure. This class provides API for showing snackBar, drawers, bottom sheets.Scaffold will expand or occupy the whole device screen. It will occupy the available space. Scaffold will provide a framework to implement the basic material design layout of the application. 
 ## Properties of Scaffold:
 1) AppBar: It displays a horizontal bar which mainly placed at the top of the Scaffold. appBar uses the widget AppBar which has its own properties like elevation, title, brightness, etc. 
