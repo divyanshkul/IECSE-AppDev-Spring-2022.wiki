@@ -81,3 +81,4 @@ The name of the `Stateful` Widget is `MyApp` which is called from the `runApp()`
 * Stateful Widgets have an internal state and can re-render if the input data changes or if Widget’s state changes.
 * **Example**: Checkbox, Radio Button, Slider are Stateful Widgets 
 
+Further reading, [Important widgets](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Important-Widgets)
