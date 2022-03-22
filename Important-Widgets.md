@@ -173,7 +173,9 @@ Widget tile(...) {
 ### Useful links
 
 [Flutter Widgets Catelog](https://flutter.dev/docs/development/ui/widgets)
+
 [Container cheat sheet](https://medium.com/jlouage/container-de5b0d3ad184)
+
 [Row/Column cheat sheet](https://medium.com/jlouage/flutter-row-column-cheat-sheet-78c38d242041)
 
 
