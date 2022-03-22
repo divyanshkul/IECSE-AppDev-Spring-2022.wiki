@@ -19,8 +19,11 @@ IECSE App Dev Team
 * [Running your App on a Device](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Week-0:-Folder-structure-and-running-your-first-app)
 * [Task 0: Your First App](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Task-0:-Your-first-flutter-app)
 
-#### Week 1
-* To Be Added
+#### Week 1 :rocket:
+* [Basics of Dart and OOP]
+* [What is a WIDGET?]
+* [Types of widgets]
+* [Important Widgets]
 
 
 ### Instructions - 
