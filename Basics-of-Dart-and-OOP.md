@@ -299,7 +299,7 @@ class Student extends Person {
 When we inherit a class, its methods are also available on the sub-class. The `super()` function calls the super-class constructor and `super` keyword points to the super-class. We can also call super-class instance methods using `super.superClassMethod()` syntax.
 
 
-#### This is an overview of Object Oriented Programming in Dart which is required for Flutter developement, and ofcourse there is much more to learn as OOP itself is one of the vast and amazing concepts.
+_This is an overview of Object Oriented Programming in Dart which is required for Flutter development, and ofcourse there is much more to learn, as OOP in general, itself is one of the vast and amazing concepts of programming!_
 
 
 
