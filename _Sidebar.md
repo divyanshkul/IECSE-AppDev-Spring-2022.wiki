@@ -13,3 +13,4 @@
 * [What is a WIDGET?](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/What-is-a-WIDGET%3F)
 * [Types of widgets](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Types-of-Widgets)
 * [Important Widgets](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Important-Widgets)
+* [Task 1](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Task---Week1)
