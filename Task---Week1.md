@@ -11,7 +11,7 @@ Create a folder named Task 1
 We need you to add only the `assets`, `lib` folders, the `pubspec.yaml` file, and a screenshot of your app. Please note that you have to add all these files and folder in the `Task 1` folder.
 Make sure that you document your progress, in the Markdown file that you created in `Task 0`, in the following format:
 
-```
+```markdown
 # Week 1
 
 ## Task Description:
