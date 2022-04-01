@@ -7,4 +7,5 @@ Welcome to Week 1, this week you'll get to know the basics of Dart programming l
 * [What is a WIDGET?](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/What-is-a-WIDGET%3F)
 * [Types of widgets](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/)
 * [Important Widgets](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/)
+* Weekly Task
 
