@@ -5,6 +5,7 @@ Assets are components of the app that are not coded by us but are required in th
 To add assets in our app we will follow these steps :
 
 * First create an `assets` folder in the root directory of the app, and add the image(s) or fonts required by your app in this folder.
+
 ![assets_1](https://user-images.githubusercontent.com/75851313/162791665-cd8bec17-afc0-44f4-ac85-7d4260826f24.png)
 
 * Now open the `pubspec.yaml` file. This file specifies all the dependencies, assets, etc. which are needed for your app. Here is the code for the `pubspec.yaml` file:
