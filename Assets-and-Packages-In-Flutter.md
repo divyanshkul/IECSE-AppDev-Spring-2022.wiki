@@ -54,7 +54,7 @@ A package is a namespace that contains a group of similar types of classes, inte
 
 To add packages to our app, we add the necessary code to the `pubspec.yaml` file, in the dependencies section as follows. Here we are adding the package `url_launcher` as an example.
 
-```dart
+```yaml
 dependencies:
   flutter:
     sdk: flutter
