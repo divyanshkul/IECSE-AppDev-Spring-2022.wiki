@@ -66,4 +66,24 @@ Another way to add packages is to type in the package name, without mentioning t
 cupertino_icons:
 url_launcher:
 ```
+But, for both of these methods to work, you need to be connected to the Internet.
 
+### Importing Packages
+To use these packages, we have to import them in our `main.dart` file.
+```dart
+import 'package:flutter/material.dart';
+import 'package:url_launcher/url_launcher.dart';
+```
+
+After importing the packages, you can now use them as you like. For example, to use the `url_launcher` package, we add the following code to the `Column` widget in the `children` parameter.
+
+```dart
+IconButton(
+  icon: Icon(Icons.info),
+    onPressed: () {
+      launch("https://flutter.dev/");
+    },
+),
+```
+
+Here, an `IconButton` widget is added. Therefore, on clicking the widget, the `launch()` method redirects to the [flutter.dev](https://flutter.dev) website.
