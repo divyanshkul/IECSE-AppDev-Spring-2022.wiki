@@ -1,4 +1,4 @@
-## Widgets In Flutter-3
+## Some more widgets
 We are going to explore some more widgets in this week.
 
 In the previous tasks, we have used Widgets that were very primitive. This week we will learn about some widgets that are a bit more sophisticated but are easier to use and shortens your code drastically if there are too many widgets to deal with.
