@@ -16,7 +16,7 @@
 * [Task 1](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Task---Week1)
 
 ## [Week 2](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Week-2)
-* [Assets and Packages In Flutter](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Basics-of-Dart-and-OOP)
+* [Assets and Packages In Flutter](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Assets-and-Packages-In-Flutter)
 * [Navigation and Routing in Flutter](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/What-is-a-WIDGET%3F)
 * [Some more widgets](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Types-of-Widgets)
 * [Task2](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Important-Widgets)
