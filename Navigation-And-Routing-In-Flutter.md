@@ -54,3 +54,10 @@ Until now, you have been writing all your code in the `main.dart` file with a si
 To make the code less complex and readable for the developer, we create separate `.dart` files to keep different classes and Widgets. The general convention is to keep a single class in a single `.dart` file and place these files into different folders according to their functions. For example, if we have a set of classes handling the login and sign up of a user in a social media app, we will organise the files in a folder with a name similar to the tasks they perform which in this case is `Authentication`. Similarly, the classes and widgets constituting the social media app's home page can be classified into the folder name `Home`.
 
 Generally, we name the files so that it maintains similarity to the name of the class inside it.
+
+### Resources
+
+* [Navigate to a new screen and back](https://flutter.dev/docs/cookbook/navigation/navigation-basics)
+* [Navigate with named routes](https://flutter.dev/docs/cookbook/navigation/named-routes)
+* [Animate a page route transition](https://flutter.dev/docs/cookbook/animation/page-route-animation)
+* [Navigation in Flutter](https://flutter.dev/docs/cookbook/navigation)
