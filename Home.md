@@ -24,12 +24,13 @@ IECSE App Dev Team
 * [What is a WIDGET?](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/What-is-a-WIDGET%3F)
 * [Types of widgets](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Types-of-Widgets)
 * [Important Widgets](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Important-Widgets)
+* [Task 1](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Task1)
 
 #### Week 2 :rocket:
 * [Assets and Packages In Flutter](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Assets-and-Packages-In-Flutter)
 * [Navigation and Routing in Flutter](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Navigation-And-Routing-In-Flutter)
 * [Some more widgets](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Some-more-widgets)
-* [Task2](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Important-Widgets)
+* [Task 2](https://github.com/divyanshkul/IECSE-AppDev-Spring-2022/wiki/Task2)
 
 ### Instructions - 
 1. We will be using GitHub to accept and upload all your solutions to the tasks in the winter project
